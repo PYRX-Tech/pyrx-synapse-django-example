@@ -1,6 +1,6 @@
 # Synapse Django Example
 
-Example showing how to use [pyrx-synapse](https://pypi.org/project/pyrx-synapse/) with Django.
+All 16 SDK endpoints with [pyrx-synapse](https://pypi.org/project/pyrx-synapse/) + Django.
 
 ## Setup
 
@@ -11,10 +11,8 @@ Example showing how to use [pyrx-synapse](https://pypi.org/project/pyrx-synapse/
 
 ## Endpoints
 
-- `POST /api/track` — Track an event
-- `POST /api/identify` — Identify a contact
+**Core:** POST /api/track, /api/track/batch, /api/identify, /api/identify/batch, /api/send
+**Contacts:** GET /api/contacts, GET /api/contacts/<id>, PUT /api/contacts/<id>/update, DELETE /api/contacts/<id>/delete
+**Templates:** GET /api/templates, POST /api/templates/create, GET/PUT/DELETE /api/templates/<slug>, POST /api/templates/<slug>/preview
 
-## Learn more
-
-- [Synapse Documentation](https://synapse.pyrx.tech/developers)
-- [Python SDK Reference](https://synapse.pyrx.tech/developers/sdks/python)
+- [Synapse Docs](https://synapse.pyrx.tech/developers)

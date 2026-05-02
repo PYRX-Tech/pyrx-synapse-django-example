@@ -1,2 +1,2 @@
-pyrx-synapse
+pyrx-synapse>=0.1.7
 django
